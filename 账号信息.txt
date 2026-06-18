@@ -1,0 +1,26 @@
+企业个人邮箱地址:
+Junqiang.wei@kiwigame.com
+mac电脑密码:1234
+
+
+git reset --hard  强制回到提交的状态
+git branch -D feature/20251103/mission    强制删除本地分支
+
+苹果谷歌商店地址:
+Google Play：https://play.google.com/store/apps/details?id=com.ppgo.dis
+App Store：https://apps.apple.com/ca/app/pppoker-go/id6472884170
+
+
+PW: 20190517abc
+Unity账号密码：
+Email: yue.chen@kiwigame.com
+FCBmessi0
+
+流沙爆爆移动端
+
+LevelPlay
+KeyID c004625d-954d-4228-85ef-a83b749396d7
+SecretKey GrS7OEf28S28Exf76TjQKK2axciYuUUd
+
+使用的账户邮箱
+u3d 1919939477@qq.com
